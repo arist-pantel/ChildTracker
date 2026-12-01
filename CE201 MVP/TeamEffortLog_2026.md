@@ -17,8 +17,44 @@
 
 *Do the same for each fully completed sprint.*
 
+## Aristomenis Pantelopoulos
 
-## Team member name 2
+### MVP storage task — University Weeks 4–6
 
-*Repeat for each team member, i.e. with more subheadings "Sprint1, Sprint2, ... Sprint N"*
+My main task is [#24681 — MVP design requirement-Store data](https://csee-tuleap.essex.ac.uk/plugins/tracker/?aid=24681), which is assigned to me. I created it on 28 October 2026 and it is still **In Progress**. I have spent approximately **20 hours in total** on my contributions so far.
 
+#### Database storage and testing
+
+- I set up SQLite storage for child profiles and sleep records. I added the database tables and functions for saving entries, with checks for missing values, invalid dates and incorrect child IDs.
+- I added an interactive storage demo so I could enter a sleep session and read the saved records back.
+- I committed the child and sleep storage on 7 November 2026.
+- I then worked on connecting the existing sleep input and child deletion code to the same database. I committed these changes on 11 November 2026.
+- I added nappy storage with the options wet, soiled, mixed and dry. Each entry includes the child ID and the date and time of the change.
+- I added temperature storage for Celsius and Fahrenheit readings, keeping the value and unit entered by the user. I also updated child deletion to include the new record types.
+- I checked the storage using a temporary database. The checks covered saving and reading records after reopening the database, rejecting invalid entries and removing a child's related records.
+- I committed the nappy and temperature changes on 12 November 2026. These storage changes are implemented, but the overall task is still In Progress because the application still needs further integration.
+
+Relevant commits in the team's Tuleap Git repository
+
+- [4f24cfbfe7 — Child profiles and sleep storage — 7 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=4f24cfbfe78f7f8599dc80dcc894f434777c2217)
+- [a1180bd53e — Shared database integration — 11 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=a1180bd53eb0b61b10e10fcd3dd029a5db7e7727)
+- [4744143c75 — Nappy and temperature storage — 12 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=4744143c7532f0404dc48af20900ce56a88b3d06)
+
+#### Design documentation
+
+- I added the team's design document to the repository on 4 November 2026 so it was available alongside the code.
+- The document covers the planned features and how users would move through the app.
+
+[af00780c80 — Design document commit — 4 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=af00780c803652d39c221693a0a5669c75e94b1d)
+
+### Report preparation — University Week 9
+
+- I put together the requirements and risk assessment using our planning document and Tuleap records.
+- I included the six user stories, functional and non-functional requirements, a use case and feeding entry rules.
+- I added the three risks with their owners, ratings and current statuses.
+
+[Requirements and Risk Assessment](RequirementsAndRiskAssessment_2026.md)
+
+### Time spent
+
+I estimate that I have spent about 20 hours across these contributions. I have not recorded a separate hour total for each activity.
