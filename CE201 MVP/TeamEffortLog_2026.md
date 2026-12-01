@@ -58,3 +58,33 @@ Relevant commits in the team's Tuleap Git repository
 ### Time spent
 
 I estimate that I have spent about 20 hours across these contributions. I have not recorded a separate hour total for each activity.
+
+
+
+## Daniel Little
+
+### MVP Design Requirement - Withdrawing data - University week 3 - 9
+
+* I was tasked with the [#24094 MVP Design Requirement - Withdrawing Data](https://csee-tuleap.essex.ac.uk/plugins/tracker/?aid=24094)
+* This task is still being worked on and I have spent 10 hours on this project so far.
+
+### Child deletion feature - University Week 4 - 9
+
+* I designed a delete file. I added a connection to the database to allow the child data to be selected and deleted.
+* I added an input feature to allow for specific child ids to be searched for. This feature was tested and exception
+  arguments were added for if the id doesn't exist or if the input is not an integer.
+* I added the delete executions that would delete the child data from the database if it matched the inputted id.
+* I committed this file on 10th November 2026.
+* After the database feature were completed I updated my delete file to also delete additional child data rom the database.
+* I committed thus change on 1st December 2026.
+
+### Design Documentation - University Week 3
+
+* I created a design document where I researched the feature and looked at similar ones from other apps.
+* This allowed us to gather an idea as to how our feature would look in the app.
+
+### Tuleap Commits
+
+* [28c29ba3c4 - Added basic method for deleting and withdrawing data for children and sleep records - 10 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=28c29ba3c4fbeea92cab3439e3cf030d0acb78f6)
+
+* [5de0de855e - Updated delete feature to include feeding, nappy and temperature records - 1 December 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=5de0de855ed8f3b378637a1b4e2d3ab3d7f62933)
