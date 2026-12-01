@@ -32,7 +32,9 @@ def delete():
                 print("Please enter an integer")
 
 
-
+        connection.execute("DELETE FROM feeding_records WHERE child_id = ?", (id_input,))
+        connection.execute("DELETE FROM nappy_records WHERE child_id = ?", (id_input,))
+        connection.execute("DELETE FROM temperature_records WHERE child_id = ?", (id_input,))
         connection.execute("DELETE FROM sleep_records WHERE child_id = ?", (id_input,))
         connection.execute("DELETE FROM growth_records WHERE child_id = ?", (id_input,))
         connection.execute("DELETE FROM children WHERE id = ?", (id_input,))
