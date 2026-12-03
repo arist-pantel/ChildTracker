@@ -99,7 +99,7 @@ function temp_needtodo_thing_load_demo_data() {
     add('medication_doses', { child_id: alex, given_at: fmt(at(d, t)), medicine: med, reason: 'General fever', amount: med === 'Paracetamol' ? 5 : 2.5, unit: 'ml', plan_id: null }, doseRule);
   }
 
-#
+
   const plan = { child_id: alex, medicine: 'Amoxicillin', reason: 'Ear infection', amount: 5, unit: 'ml', start_at: fmt(at(3, '07:00')), times_per_day: 3, hours_apart: 8, days: 5 };
   validate.medicationPlan({ childId: plan.child_id, medicine: plan.medicine, reason: plan.reason, amount: plan.amount, unit: plan.unit, startAt: plan.start_at, timesPerDay: plan.times_per_day, hoursApart: plan.hours_apart, days: plan.days });
   const planId = db.nextId.medication_plans++;

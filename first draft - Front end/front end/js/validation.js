@@ -9,7 +9,7 @@ class ValidationError extends Error {}
 
 function pad2(n) { return String(n).padStart(2, '0'); }
 
-/** "2026-11-25" + "08:05" -> "2026-11-25 08:05" (the backend format YYYY-MM-DD HH:MM). */
+/** "2026-11-25" + "01:11" -> "2026-11-25 01:11" (the backend format YYYY-MM-DD HH:MM). */
 function joinDateTime(date, time) { return `${(date || '').trim()} ${(time || '').trim()}`; }
 
 function toDateTimeString(d) {
