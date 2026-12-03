@@ -62,6 +62,34 @@ Relevant commits in the team's Tuleap Git repository
 I estimate that I have spent about 20 hours across these contributions. I have not recorded a separate hour total for each activity.
 
 
+## Dhananjay Achall
+
+## Code written Week 7-9
+* Front end - Index page - I have written the index page for the aplication - The main App front end
+* Front end - CSS - I have written the styles for the aplication
+* Front end - analysis.js - the breakdown of data for usability in the front end
+* Front end - API-JS - Connecting the back end DB to the front end
+* Front end - app.js - main app function - Buttons, main fetures
+* Front end - Chart.js written to display data as charts
+* Front end - temp_needtodo_thing_demo_data.js - Demonstrative data used to prove it all works
+* Front end - temp_needtodo_thing_store.js - a perlimanary store until all code is done for the storage file (mostly done)
+* Front end - validation.js validation of user inputs and submition of data
+* Front end- PHP implementation temp Temporary db.php and storage.php  a base skelleton until the db files are converted to PHP files.
+
+## Product demonstation mvp file
+* written the demonstration file for the aplication - screen shots and stress testing (that hasnt made it until the final vertion) 
+
+## summery 
+* I have written the entire front end of the aplication with back end implimentation and space for future code -
+* wrote the product demonstation code as I have the knowladge of the front end code to write this code.
+* written some of the back end to ensure functional code for front end
+
+# Time taken
+* code 5-6 hours the majority of this was done in two sessions
+* product demonstation 2 1/2 hours
+* updating tuleap and logging work 2 hours 
+* Total time taken ~10 1/2 hours
+
 
 ## Daniel Little
 
