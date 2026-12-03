@@ -118,3 +118,16 @@ I estimate that I have spent about 20 hours across these contributions. I have n
 * [28c29ba3c4 - Added basic method for deleting and withdrawing data for children and sleep records - 10 November 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=28c29ba3c4fbeea92cab3439e3cf030d0acb78f6)
 
 * [5de0de855e - Updated delete feature to include feeding, nappy and temperature records - 1 December 2026](https://csee-tuleap.essex.ac.uk/plugins/git/g201053/main?a=commit&h=5de0de855ed8f3b378637a1b4e2d3ab3d7f62933)
+
+## Cameron Bew
+
+### Sprint 1 (University Weeks 3-4):
+
+* I researched similar websites/ apps to our project, drawing inspiration and designs features to be implemented for our MVP and beyond.
+* I also spent time researching how to develop my chosen project feature, looking into how those other websites complete similar tasks and weighing the pros and cons of each method before coming to an informed decision.
+* helped come up with initial user stories to aid in out project structure.
+
+### MVP Design Requirement - Loading data from database and displaying in as a graph
+
+* I was tasked with loading and displaying data from the database
+* This is still being worked on as the back end develops and changes
