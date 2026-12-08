@@ -131,3 +131,11 @@ I estimate that I have spent about 20 hours across these contributions. I have n
 
 * I was tasked with loading and displaying data from the database
 * This is still being worked on as the back end develops and changes
+
+##  Fabian Halili
+
+### Sprint 1 (University Weeks 2-4):
+
+* When I joined, I was told to start making a basic GUI for the website. I started off with the html and css of the website so that there was basic layout. This took me an hour to complete.
+* I then started to add javascript to the website to add functionality such as being able to add a child profile and being able to add things like when did they sleep and what did they feed their child. This took me 2 and a half hours to complete.
+* However, another group memeber started to create and finish the front end for the project meaning I haven't added anything towards the project so far so I need to ask what I can do for the project to help out.
